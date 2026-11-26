@@ -59,8 +59,8 @@
         minRadius:     80,          // px, just outside the moon (moon radius ~70)
         maxRadius:     1250,        // px, past the frame corner so rings exit cleanly
         spacingCurve:  1.6,         // >1 = rings bunch near the moon, open up outward
-        thickness:     48,          // px, glass band width at mid-travel
-        rimWidth:      2.0,         // px, bright edge lines
+        thickness:     16,          // px, glass band width at mid-travel (fine lines)
+        rimWidth:      1.2,         // px, bright edge lines
         bodyOpacity:   14,          // %, faint frosted body (the refraction does the real work)
         rimOpacity:    80,          // %
         masterOpacity: 100,         // %
@@ -71,10 +71,10 @@
         phaseJitter:   [0.00, 0.12, -0.08, 0.15, -0.05, 0.09, -0.12, 0.06, -0.1, 0.04],
 
         // Glass shading (Bevel Alpha). Sun is upper right in this shot.
-        bevelThickness: 3.5,
+        bevelThickness: 1.5,
         lightAngle:     -55,
         lightIntensity: 0.55,
-        softness:       0.8,
+        softness:       0.5,
 
         // Organic warp so rings aren't CAD-perfect
         warpAmount:      6,
@@ -82,8 +82,8 @@
         warpEvolveSpeed: 30,        // deg/s
 
         // Refraction
-        refractAmount:  45,         // px. Negative flips the bend direction
-        mapBlur:        8,          // px, softens the band edges of the bend
+        refractAmount:  22,         // px. Negative flips the bend direction
+        mapBlur:        3,          // px, softens the band edges of the bend
 
         addToRenderQueue: true,
         alphaTemplate:    "High Quality with Alpha"   // ProRes 4444, RGB + Alpha
